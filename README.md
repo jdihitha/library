@@ -9,6 +9,7 @@ This application helps manage students and their course assignments using relati
 ✏️ Edit Student – Update student details and modify course mapping
 🔗 Relational Mapping – Student–Course relationship using JPA (inner join)
 💾 Database Integration – Persistent storage using MySQL + Hibernate
+
 🛠️ Tech Stack
 Java 17
 Spring Boot 3.2.0
@@ -17,12 +18,14 @@ Spring MVC
 JSP + JSTL
 MySQL
 Maven
+
 🗄️ Database Setup
-Start MySQL server on localhost:3306
+
 Create database:
 CREATE DATABASE student;
 Tables will be auto-generated using:
 spring.jpa.hibernate.ddl-auto=update
+
 🚀 How to Run
 Clone the repository
 Open terminal in project folder
@@ -32,8 +35,7 @@ mvn spring-boot:run
 or
 
 ./mvnw spring-boot:run
-Open browser:
-http://localhost:8080
+
 📁 Project Structure
 controller – Handles web requests and routing
 service – Business logic layer
