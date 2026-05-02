@@ -1,59 +1,42 @@
-# Student Management System
+🎓 Student Management System
 
-A simple, robust Student Course Management application built with Spring Boot, Spring Data JPA, and JSP. This application allows you to manage a list of students, add new students, edit existing students, and map them to their respective courses using an inner join relationship.
+A simple and robust Student Course Management System built using Spring Boot, Spring Data JPA, JSP, and MySQL.
+This application helps manage students and their course assignments using relational database mapping.
 
-## Features
-
-- **View Students:** View a comprehensive list of all students and their associated course details.
-- **Add Student:** Enroll a new student and assign them to an existing course.
-- **Edit Student:** Update an existing student's details and modify their course mappings.
-- **Database Integration:** Full integration with MySQL using Hibernate/JPA for data persistence.
-
-## Technologies Used
-
-- **Java 17**
-- **Spring Boot 3.2.0**
-- **Spring Data JPA**
-- **Spring Web MVC**
-- **Jakarta Server Pages (JSP)** & **JSTL**
-- **MySQL Database**
-- **Maven**
-
-## Screenshots
-
-
-
-## Getting Started
-
-### Prerequisites
-
-- Java 17 or higher
-- Maven installed
-- MySQL Server running on `localhost:3306`
-
-### Database Setup
-
-1. Open your MySQL client.
-2. Create the database: `CREATE DATABASE student;`
-3. The application uses `ddl-auto=update` so the `student` and `course` tables will be generated automatically upon starting the application for the first time.
-
-### Running the Application
-
-1. Clone or download this repository.
-2. Navigate to the project root directory.
-3. Run the following command:
-
-```bash
+✨ Features
+📋 View Students – Display all students with their assigned course details
+➕ Add Student – Register new students and assign courses
+✏️ Edit Student – Update student details and modify course mapping
+🔗 Relational Mapping – Student–Course relationship using JPA (inner join)
+💾 Database Integration – Persistent storage using MySQL + Hibernate
+🛠️ Tech Stack
+Java 17
+Spring Boot 3.2.0
+Spring Data JPA
+Spring MVC
+JSP + JSTL
+MySQL
+Maven
+🗄️ Database Setup
+Start MySQL server on localhost:3306
+Create database:
+CREATE DATABASE student;
+Tables will be auto-generated using:
+spring.jpa.hibernate.ddl-auto=update
+🚀 How to Run
+Clone the repository
+Open terminal in project folder
+Run:
 mvn spring-boot:run
-```
-*(Or use `.\mvnw spring-boot:run` if you are using the Maven Wrapper).*
 
-4. The application will start on `http://localhost:8080`.
+or
 
-## Project Structure
-
-- `com.project.management.controller`: Handles routing and web requests.
-- `com.project.management.service`: Contains business logic and interacts with the repository layer.
-- `com.project.management.repository`: Spring Data JPA interfaces for database queries.
-- `com.project.management.entity`: JPA Entities representing database tables (`Student`, `Course`).
-- `src/main/webapp/WEB-INF/jsp`: Contains the JSP view files for rendering the frontend pages.
+./mvnw spring-boot:run
+Open browser:
+http://localhost:8080
+📁 Project Structure
+controller – Handles web requests and routing
+service – Business logic layer
+repository – Database operations (Spring Data JPA)
+entity – JPA models (Student, Course)
+webapp/WEB-INF/jsp – JSP frontend pages
