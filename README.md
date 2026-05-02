@@ -21,21 +21,7 @@ A simple, robust Student Course Management application built with Spring Boot, S
 
 ## Screenshots
 
-### 1. Student List
-View the list of all students in the system.
-![Student List](public/student-course-list.png)
 
-### 2. Add New Student
-Form to register a new student and map them to a course.
-![Add Student](public/Add-student.png)
-
-### 3. Update Existing Student
-Edit details of a student currently enrolled in the system.
-![Update Student](public/updatingexistingone.png)
-
-### 4. Data Updated
-View the updated records after a successful edit operation.
-![Data Updated](public/data-updated.png)
 
 ## Getting Started
 
